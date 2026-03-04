@@ -1,0 +1,5 @@
+# 天命兵器谱 - Streamlit 应用依赖
+# 最低版本要求
+
+streamlit>=1.28.0
+plotly>=5.18.0
